@@ -1,6 +1,5 @@
 <div align="center">
-  <img src="./banner.png" alt="A drone flying above misty mountain ridges at dawn" width="100%">
-  <h1>OxAstra</h1>
+  <img src="./oxastra-banner.svg" alt="OxAstra" width="100%">
   <p>Edge AI and autonomous aerial robotics</p>
   <p>
     <a href="https://oxastra.com/">Website</a> ·
